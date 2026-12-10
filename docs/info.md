@@ -39,3 +39,9 @@ On the left half of the waveform, the load pin is high, so the program is being 
 The design is laid out on a 1x2 tile in the GF180MCU process, with a die size of about 346 x 325 um. It uses 1,963 standard cells (not counting fill and tap cells), 269 of which are flip-flops: 256 for the 32 memory registers, 8 for the accumulator, and 5 for the program counter. The cells fill about 60% of the core area, and the layout passes the DRC, LVS, and antenna checks with no errors
 
 ![Chip layout (GDS) of the 8-bit CPU](layout.jpg)
+
+## Online FPGA testing
+
+My FPGA hasn't arrived, so in the mean time, I decided to use https://ps1.fpgas.online/fpgas/ to test my fpga online remotely. I used WSL to generate the bitstream via the openXC7 toolchain. Here it is running my Fibonacci program, and it alligns to the waveform output, giving the next Fibonacci number every three clocks.
+
+![Fibonacci program running on a remote FPGA](fpga_online.png)
