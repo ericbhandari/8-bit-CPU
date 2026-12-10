@@ -42,6 +42,6 @@ The design is laid out on a 1x2 tile in the GF180MCU process, with a die size of
 
 ## Online FPGA testing
 
-My FPGA hasn't arrived, so in the mean time, I decided to use https://ps1.fpgas.online/fpgas/ to test my fpga online remotely. I used WSL to generate the bitstream via the openXC7 toolchain. Here it is running my Fibonacci program, and it alligns to the waveform output, giving the next Fibonacci number every three clocks.
+My FPGA hasn't arrived, so in the mean time, I decided to use https://ps1.fpgas.online/fpgas/ to test my fpga online remotely. I used WSL to generate the bitstream via the openXC7 toolchain. Here it is running my Fibonacci program, and it alligns to the waveform output, returning Fibonacci numbers every other output such that the previous output is the number before the previous and the one before is the previous Fibonacci number (Fibonacci[n], Fibonacci[n-1], Fibonacci[n]+Fibonacci[n-1]).
 
 ![Fibonacci program running on a remote FPGA](fpga_online.png)
